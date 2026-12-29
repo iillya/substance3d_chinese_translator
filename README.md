@@ -1,5 +1,7 @@
 # Substance 3D 中文翻译补全插件
 
+[下载正式版 v1.3.8](https://github.com/iillya/substance3d_chinese_translator/releases/tag/v1.3.8)
+
 为 Windows 版 **Adobe Substance 3D Painter（SP）** 和 **Adobe Substance 3D Designer（SD）** 补全界面、资源名称和部分节点文字的中文翻译。两个软件使用同一个安装包。
 
 翻译只作用于显示：输入内容、资源原名和项目数据保留原样。关闭插件翻译后，恢复软件原来的显示，包括软件自带的中文。

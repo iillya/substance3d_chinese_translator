@@ -40,7 +40,7 @@ class AuditRegressionTests(unittest.TestCase):
             for name in ns["RELEASE_FILE_ALLOWLIST"]:
                 content = "new version"
                 if name == "pluginInfo.json":
-                    content = json.dumps({"name": "substance3d_chinese_translator", "version": "1.3.7"})
+                    content = json.dumps({"name": "substance3d_chinese_translator", "version": "1.3.8"})
                 archive.writestr(name, content)
         return str(path)
 
